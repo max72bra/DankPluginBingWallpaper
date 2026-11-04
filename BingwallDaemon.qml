@@ -249,9 +249,9 @@ PluginComponent {
 
     function downloadWallpaper() {
         const bingApiUrl = `https://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=1&mkt=${root.systemLocale}`
-        Proc.runCommand(null, ["curl", "-s", bingApiUrl], (output, exitCode) => {
-            if (exitCode === 6 || exitCode === 7 || exitCode === 28) {
-                // couldn't resolve host / connect / timed out: most likely offline, retry on next check
+        Proc.runCommand(null, ["curl", "-s", "--max-time", "15", bingApiUrl], (output, exitCode) => {
+            if (exitCode === 6 || exitCode === 7 || exitCode === 28 || exitCode === 124) {
+                // couldn't resolve host / connect / timed out (124 = Proc timeout): most likely offline, retry on next check
                 console.error("Wallpaper of the day: Bing unreachable, no internet? (curl exit code " + exitCode + ")")
                 if (root.isForcing) ToastService.showError("Wallpaper of the Day: Bing unreachable")
                 finishCheck(true)
@@ -301,7 +301,7 @@ PluginComponent {
                     Proc.runCommand(null, ["rm", "-f", temporaryPath], () => finishCheck(true), 0)
                 }
 
-                Proc.runCommand(null, ["curl", "-f", "-sS", "-L", "-o", temporaryPath, root.fullImageUrl], (output, exitCode) => {
+                Proc.runCommand(null, ["curl", "-f", "-sS", "-L", "--max-time", "120", "-o", temporaryPath, root.fullImageUrl], (output, exitCode) => {
                     if (exitCode !== 0) {
                         failDownload("Failed to download image (curl exit code " + exitCode + ")")
                         return
@@ -334,12 +334,12 @@ PluginComponent {
                             finishCheck(false)
                         }
                     })
-                }, 0)
+                }, 0, 125000)
             } catch (e) {
                 console.error("Wallpaper of the day: Error parsing Bing API response: ", e)
                 finishCheck(true)
             }
-        }, 0)
+        }, 0, 20000)
     }
 
     function bingNotification() {
