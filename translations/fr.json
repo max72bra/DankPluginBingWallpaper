@@ -1,0 +1,107 @@
+{
+    "A wallpaper downloader from Bing": {
+        "A wallpaper downloader from Bing": "Télécharge les fonds d'écran de Bing"
+    },
+    "Regional settings": {
+        "Regional settings": "Paramètres régionaux"
+    },
+    "Bing region": {
+        "Bing region": "Région Bing"
+    },
+    "Region used to pick the Bing image of the day. Automatic uses your system locale. Markets not listed here are treated by Bing as Rest of World.": {
+        "Region used to pick the Bing image of the day. Automatic uses your system locale. Markets not listed here are treated by Bing as Rest of World.": "Région utilisée pour choisir l'image du jour de Bing. Automatique utilise la langue du système. Les marchés absents de la liste sont traités par Bing comme Reste du monde."
+    },
+    "Automatic (system locale)": {
+        "Automatic (system locale)": "Automatique (langue du système)"
+    },
+    "Brazil (pt-BR)": {
+        "Brazil (pt-BR)": "Brésil (pt-BR)"
+    },
+    "Canada (en-CA)": {
+        "Canada (en-CA)": "Canada (en-CA)"
+    },
+    "Canada (fr-CA)": {
+        "Canada (fr-CA)": "Canada (fr-CA)"
+    },
+    "China (zh-CN)": {
+        "China (zh-CN)": "Chine (zh-CN)"
+    },
+    "France (fr-FR)": {
+        "France (fr-FR)": "France (fr-FR)"
+    },
+    "Germany (de-DE)": {
+        "Germany (de-DE)": "Allemagne (de-DE)"
+    },
+    "India (en-IN)": {
+        "India (en-IN)": "Inde (en-IN)"
+    },
+    "Italy (it-IT)": {
+        "Italy (it-IT)": "Italie (it-IT)"
+    },
+    "Japan (ja-JP)": {
+        "Japan (ja-JP)": "Japon (ja-JP)"
+    },
+    "Spain (es-ES)": {
+        "Spain (es-ES)": "Espagne (es-ES)"
+    },
+    "United Kingdom (en-GB)": {
+        "United Kingdom (en-GB)": "Royaume-Uni (en-GB)"
+    },
+    "United States (en-US)": {
+        "United States (en-US)": "États-Unis (en-US)"
+    },
+    "Rest of World (ROW)": {
+        "Rest of World (ROW)": "Reste du monde (ROW)"
+    },
+    "General settings": {
+        "General settings": "Paramètres généraux"
+    },
+    "Send me a notification": {
+        "Send me a notification": "M'envoyer une notification"
+    },
+    "Show desktop notifications whenever a new wallpaper is downloaded and applied": {
+        "Show desktop notifications whenever a new wallpaper is downloaded and applied": "Afficher une notification à chaque fois qu'un nouveau fond d'écran est téléchargé et appliqué"
+    },
+    "Keep only the last wallpaper": {
+        "Keep only the last wallpaper": "Conserver uniquement le dernier fond d'écran"
+    },
+    "Deletes previous wallpapers, keeping only the latest one. If disabled, it may consume disk space over time.": {
+        "Deletes previous wallpapers, keeping only the latest one. If disabled, it may consume disk space over time.": "Supprime les fonds d'écran précédents et ne garde que le plus récent. Si désactivé, l'espace disque utilisé peut augmenter avec le temps."
+    },
+    "Enable compatibility with\nGnome Extension Bing Wallpaper": {
+        "Enable compatibility with\nGnome Extension Bing Wallpaper": "Activer la compatibilité avec\nl'extension Gnome Bing Wallpaper"
+    },
+    "Store images in the same location as the Gnome Extension Bing Wallpaper (usually ~/Pictures/BingWallpaper)": {
+        "Store images in the same location as the Gnome Extension Bing Wallpaper (usually ~/Pictures/BingWallpaper)": "Enregistrer les images au même endroit que l'extension Gnome Bing Wallpaper (généralement ~/Pictures/BingWallpaper)"
+    },
+    "Enable daily refresh at specific time": {
+        "Enable daily refresh at specific time": "Actualiser chaque jour à heure fixe"
+    },
+    "Change the wallpaper only at a specific time each day (replaces the 3-hour check). If Bing has not published today's image yet, it retries every 30 minutes.": {
+        "Change the wallpaper only at a specific time each day (replaces the 3-hour check). If Bing has not published today's image yet, it retries every 30 minutes.": "Change le fond d'écran uniquement à une heure fixe chaque jour (remplace la vérification toutes les 3 heures). Si Bing n'a pas encore publié l'image du jour, nouvel essai toutes les 30 minutes."
+    },
+    "Daily refresh time (24h format)": {
+        "Daily refresh time (24h format)": "Heure de l'actualisation quotidienne (format 24 h)"
+    },
+    "Time to refresh wallpaper daily (format: HH:MM, e.g., 09:00 for 9 AM). Only used if daily refresh is enabled above.": {
+        "Time to refresh wallpaper daily (format: HH:MM, e.g., 09:00 for 9 AM). Only used if daily refresh is enabled above.": "Heure de l'actualisation quotidienne du fond d'écran (format HH:MM, par ex. 09:00 pour 9 h). Utilisée uniquement si l'actualisation quotidienne est activée."
+    },
+    "Wallpaper of the Day: update timer stopped": {
+        "Wallpaper of the Day: update timer stopped": "Wallpaper of the Day : actualisation automatique arrêtée"
+    },
+    "Wallpaper of the Day: update timer started": {
+        "Wallpaper of the Day: update timer started": "Wallpaper of the Day : actualisation automatique démarrée"
+    },
+    "Wallpaper of the Day: inotifywait not found - install inotify-tools": {
+        "Wallpaper of the Day: inotifywait not found - install inotify-tools": "Wallpaper of the Day : inotifywait introuvable - installez inotify-tools"
+    },
+    "Wallpaper of the Day: Bing unreachable": {
+        "Wallpaper of the Day: Bing unreachable": "Wallpaper of the Day : Bing injoignable"
+    },
+    "Wallpaper download failed": {
+        "Wallpaper download failed": "Échec du téléchargement du fond d'écran"
+    },
+    "Wallpaper check finished": {
+        "Wallpaper check finished": "Vérification du fond d'écran terminée"
+    }
+}

@@ -1,0 +1,107 @@
+{
+    "A wallpaper downloader from Bing": {
+        "A wallpaper downloader from Bing": "从 Bing 下载壁纸"
+    },
+    "Regional settings": {
+        "Regional settings": "区域设置"
+    },
+    "Bing region": {
+        "Bing region": "Bing 区域"
+    },
+    "Region used to pick the Bing image of the day. Automatic uses your system locale. Markets not listed here are treated by Bing as Rest of World.": {
+        "Region used to pick the Bing image of the day. Automatic uses your system locale. Markets not listed here are treated by Bing as Rest of World.": "用于选择 Bing 每日图片的区域。“自动”使用系统语言区域。列表中没有的市场会被 Bing 视为“世界其他地区”。"
+    },
+    "Automatic (system locale)": {
+        "Automatic (system locale)": "自动（系统语言区域）"
+    },
+    "Brazil (pt-BR)": {
+        "Brazil (pt-BR)": "巴西 (pt-BR)"
+    },
+    "Canada (en-CA)": {
+        "Canada (en-CA)": "加拿大 (en-CA)"
+    },
+    "Canada (fr-CA)": {
+        "Canada (fr-CA)": "加拿大 (fr-CA)"
+    },
+    "China (zh-CN)": {
+        "China (zh-CN)": "中国 (zh-CN)"
+    },
+    "France (fr-FR)": {
+        "France (fr-FR)": "法国 (fr-FR)"
+    },
+    "Germany (de-DE)": {
+        "Germany (de-DE)": "德国 (de-DE)"
+    },
+    "India (en-IN)": {
+        "India (en-IN)": "印度 (en-IN)"
+    },
+    "Italy (it-IT)": {
+        "Italy (it-IT)": "意大利 (it-IT)"
+    },
+    "Japan (ja-JP)": {
+        "Japan (ja-JP)": "日本 (ja-JP)"
+    },
+    "Spain (es-ES)": {
+        "Spain (es-ES)": "西班牙 (es-ES)"
+    },
+    "United Kingdom (en-GB)": {
+        "United Kingdom (en-GB)": "英国 (en-GB)"
+    },
+    "United States (en-US)": {
+        "United States (en-US)": "美国 (en-US)"
+    },
+    "Rest of World (ROW)": {
+        "Rest of World (ROW)": "世界其他地区 (ROW)"
+    },
+    "General settings": {
+        "General settings": "常规设置"
+    },
+    "Send me a notification": {
+        "Send me a notification": "发送通知"
+    },
+    "Show desktop notifications whenever a new wallpaper is downloaded and applied": {
+        "Show desktop notifications whenever a new wallpaper is downloaded and applied": "每次下载并应用新壁纸时显示桌面通知"
+    },
+    "Keep only the last wallpaper": {
+        "Keep only the last wallpaper": "仅保留最新壁纸"
+    },
+    "Deletes previous wallpapers, keeping only the latest one. If disabled, it may consume disk space over time.": {
+        "Deletes previous wallpapers, keeping only the latest one. If disabled, it may consume disk space over time.": "删除以前的壁纸，仅保留最新一张。关闭后，随着时间推移可能占用磁盘空间。"
+    },
+    "Enable compatibility with\nGnome Extension Bing Wallpaper": {
+        "Enable compatibility with\nGnome Extension Bing Wallpaper": "启用与 Gnome 扩展\nBing Wallpaper 的兼容"
+    },
+    "Store images in the same location as the Gnome Extension Bing Wallpaper (usually ~/Pictures/BingWallpaper)": {
+        "Store images in the same location as the Gnome Extension Bing Wallpaper (usually ~/Pictures/BingWallpaper)": "将图片保存在与 Gnome 扩展 Bing Wallpaper 相同的位置（通常为 ~/Pictures/BingWallpaper）"
+    },
+    "Enable daily refresh at specific time": {
+        "Enable daily refresh at specific time": "每天在指定时间刷新"
+    },
+    "Change the wallpaper only at a specific time each day (replaces the 3-hour check). If Bing has not published today's image yet, it retries every 30 minutes.": {
+        "Change the wallpaper only at a specific time each day (replaces the 3-hour check). If Bing has not published today's image yet, it retries every 30 minutes.": "仅在每天的指定时间更换壁纸（取代每 3 小时检查一次）。如果 Bing 尚未发布今天的图片，每 30 分钟重试一次。"
+    },
+    "Daily refresh time (24h format)": {
+        "Daily refresh time (24h format)": "每日刷新时间（24 小时制）"
+    },
+    "Time to refresh wallpaper daily (format: HH:MM, e.g., 09:00 for 9 AM). Only used if daily refresh is enabled above.": {
+        "Time to refresh wallpaper daily (format: HH:MM, e.g., 09:00 for 9 AM). Only used if daily refresh is enabled above.": "每天刷新壁纸的时间（格式：HH:MM，例如 09:00 表示上午 9 点）。仅在上方启用每日刷新时使用。"
+    },
+    "Wallpaper of the Day: update timer stopped": {
+        "Wallpaper of the Day: update timer stopped": "Wallpaper of the Day：自动更新已停止"
+    },
+    "Wallpaper of the Day: update timer started": {
+        "Wallpaper of the Day: update timer started": "Wallpaper of the Day：自动更新已启动"
+    },
+    "Wallpaper of the Day: inotifywait not found - install inotify-tools": {
+        "Wallpaper of the Day: inotifywait not found - install inotify-tools": "Wallpaper of the Day：未找到 inotifywait - 请安装 inotify-tools"
+    },
+    "Wallpaper of the Day: Bing unreachable": {
+        "Wallpaper of the Day: Bing unreachable": "Wallpaper of the Day：无法连接 Bing"
+    },
+    "Wallpaper download failed": {
+        "Wallpaper download failed": "壁纸下载失败"
+    },
+    "Wallpaper check finished": {
+        "Wallpaper check finished": "壁纸检查完成"
+    }
+}

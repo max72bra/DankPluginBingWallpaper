@@ -1,0 +1,107 @@
+{
+    "A wallpaper downloader from Bing": {
+        "A wallpaper downloader from Bing": "Bing 배경화면 다운로더"
+    },
+    "Regional settings": {
+        "Regional settings": "지역 설정"
+    },
+    "Bing region": {
+        "Bing region": "Bing 지역"
+    },
+    "Region used to pick the Bing image of the day. Automatic uses your system locale. Markets not listed here are treated by Bing as Rest of World.": {
+        "Region used to pick the Bing image of the day. Automatic uses your system locale. Markets not listed here are treated by Bing as Rest of World.": "Bing 오늘의 이미지를 고를 지역입니다. 자동은 시스템 로케일을 사용합니다. 목록에 없는 시장은 Bing에서 기타 지역으로 처리됩니다."
+    },
+    "Automatic (system locale)": {
+        "Automatic (system locale)": "자동 (시스템 로케일)"
+    },
+    "Brazil (pt-BR)": {
+        "Brazil (pt-BR)": "브라질 (pt-BR)"
+    },
+    "Canada (en-CA)": {
+        "Canada (en-CA)": "캐나다 (en-CA)"
+    },
+    "Canada (fr-CA)": {
+        "Canada (fr-CA)": "캐나다 (fr-CA)"
+    },
+    "China (zh-CN)": {
+        "China (zh-CN)": "중국 (zh-CN)"
+    },
+    "France (fr-FR)": {
+        "France (fr-FR)": "프랑스 (fr-FR)"
+    },
+    "Germany (de-DE)": {
+        "Germany (de-DE)": "독일 (de-DE)"
+    },
+    "India (en-IN)": {
+        "India (en-IN)": "인도 (en-IN)"
+    },
+    "Italy (it-IT)": {
+        "Italy (it-IT)": "이탈리아 (it-IT)"
+    },
+    "Japan (ja-JP)": {
+        "Japan (ja-JP)": "일본 (ja-JP)"
+    },
+    "Spain (es-ES)": {
+        "Spain (es-ES)": "스페인 (es-ES)"
+    },
+    "United Kingdom (en-GB)": {
+        "United Kingdom (en-GB)": "영국 (en-GB)"
+    },
+    "United States (en-US)": {
+        "United States (en-US)": "미국 (en-US)"
+    },
+    "Rest of World (ROW)": {
+        "Rest of World (ROW)": "기타 지역 (ROW)"
+    },
+    "General settings": {
+        "General settings": "일반 설정"
+    },
+    "Send me a notification": {
+        "Send me a notification": "알림 받기"
+    },
+    "Show desktop notifications whenever a new wallpaper is downloaded and applied": {
+        "Show desktop notifications whenever a new wallpaper is downloaded and applied": "새 배경화면을 다운로드하고 적용할 때마다 데스크톱 알림을 표시합니다"
+    },
+    "Keep only the last wallpaper": {
+        "Keep only the last wallpaper": "마지막 배경화면만 보관"
+    },
+    "Deletes previous wallpapers, keeping only the latest one. If disabled, it may consume disk space over time.": {
+        "Deletes previous wallpapers, keeping only the latest one. If disabled, it may consume disk space over time.": "이전 배경화면을 삭제하고 최신 배경화면만 남깁니다. 끄면 시간이 지나며 디스크 공간을 차지할 수 있습니다."
+    },
+    "Enable compatibility with\nGnome Extension Bing Wallpaper": {
+        "Enable compatibility with\nGnome Extension Bing Wallpaper": "Gnome 확장 Bing Wallpaper\n호환 모드 사용"
+    },
+    "Store images in the same location as the Gnome Extension Bing Wallpaper (usually ~/Pictures/BingWallpaper)": {
+        "Store images in the same location as the Gnome Extension Bing Wallpaper (usually ~/Pictures/BingWallpaper)": "Gnome 확장 Bing Wallpaper와 같은 위치에 이미지를 저장합니다 (보통 ~/Pictures/BingWallpaper)"
+    },
+    "Enable daily refresh at specific time": {
+        "Enable daily refresh at specific time": "매일 지정한 시각에 새로 고침"
+    },
+    "Change the wallpaper only at a specific time each day (replaces the 3-hour check). If Bing has not published today's image yet, it retries every 30 minutes.": {
+        "Change the wallpaper only at a specific time each day (replaces the 3-hour check). If Bing has not published today's image yet, it retries every 30 minutes.": "매일 지정한 시각에만 배경화면을 바꿉니다 (3시간마다 확인하는 방식 대신). Bing이 오늘의 이미지를 아직 게시하지 않았다면 30분마다 다시 시도합니다."
+    },
+    "Daily refresh time (24h format)": {
+        "Daily refresh time (24h format)": "매일 새로 고침 시각 (24시간 형식)"
+    },
+    "Time to refresh wallpaper daily (format: HH:MM, e.g., 09:00 for 9 AM). Only used if daily refresh is enabled above.": {
+        "Time to refresh wallpaper daily (format: HH:MM, e.g., 09:00 for 9 AM). Only used if daily refresh is enabled above.": "배경화면을 매일 새로 고칠 시각 (형식: HH:MM, 예: 오전 9시는 09:00). 위의 매일 새로 고침이 켜져 있을 때만 사용됩니다."
+    },
+    "Wallpaper of the Day: update timer stopped": {
+        "Wallpaper of the Day: update timer stopped": "Wallpaper of the Day: 자동 업데이트 중지됨"
+    },
+    "Wallpaper of the Day: update timer started": {
+        "Wallpaper of the Day: update timer started": "Wallpaper of the Day: 자동 업데이트 시작됨"
+    },
+    "Wallpaper of the Day: inotifywait not found - install inotify-tools": {
+        "Wallpaper of the Day: inotifywait not found - install inotify-tools": "Wallpaper of the Day: inotifywait를 찾을 수 없음 - inotify-tools를 설치하세요"
+    },
+    "Wallpaper of the Day: Bing unreachable": {
+        "Wallpaper of the Day: Bing unreachable": "Wallpaper of the Day: Bing에 연결할 수 없음"
+    },
+    "Wallpaper download failed": {
+        "Wallpaper download failed": "배경화면 다운로드 실패"
+    },
+    "Wallpaper check finished": {
+        "Wallpaper check finished": "배경화면 확인 완료"
+    }
+}

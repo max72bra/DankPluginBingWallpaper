@@ -1,0 +1,107 @@
+{
+    "A wallpaper downloader from Bing": {
+        "A wallpaper downloader from Bing": "Bing から壁紙をダウンロード"
+    },
+    "Regional settings": {
+        "Regional settings": "地域設定"
+    },
+    "Bing region": {
+        "Bing region": "Bing の地域"
+    },
+    "Region used to pick the Bing image of the day. Automatic uses your system locale. Markets not listed here are treated by Bing as Rest of World.": {
+        "Region used to pick the Bing image of the day. Automatic uses your system locale. Markets not listed here are treated by Bing as Rest of World.": "Bing の今日の画像を選ぶ地域です。「自動」はシステムのロケールを使用します。一覧にない市場は Bing では「その他の地域」として扱われます。"
+    },
+    "Automatic (system locale)": {
+        "Automatic (system locale)": "自動 (システムのロケール)"
+    },
+    "Brazil (pt-BR)": {
+        "Brazil (pt-BR)": "ブラジル (pt-BR)"
+    },
+    "Canada (en-CA)": {
+        "Canada (en-CA)": "カナダ (en-CA)"
+    },
+    "Canada (fr-CA)": {
+        "Canada (fr-CA)": "カナダ (fr-CA)"
+    },
+    "China (zh-CN)": {
+        "China (zh-CN)": "中国 (zh-CN)"
+    },
+    "France (fr-FR)": {
+        "France (fr-FR)": "フランス (fr-FR)"
+    },
+    "Germany (de-DE)": {
+        "Germany (de-DE)": "ドイツ (de-DE)"
+    },
+    "India (en-IN)": {
+        "India (en-IN)": "インド (en-IN)"
+    },
+    "Italy (it-IT)": {
+        "Italy (it-IT)": "イタリア (it-IT)"
+    },
+    "Japan (ja-JP)": {
+        "Japan (ja-JP)": "日本 (ja-JP)"
+    },
+    "Spain (es-ES)": {
+        "Spain (es-ES)": "スペイン (es-ES)"
+    },
+    "United Kingdom (en-GB)": {
+        "United Kingdom (en-GB)": "イギリス (en-GB)"
+    },
+    "United States (en-US)": {
+        "United States (en-US)": "アメリカ合衆国 (en-US)"
+    },
+    "Rest of World (ROW)": {
+        "Rest of World (ROW)": "その他の地域 (ROW)"
+    },
+    "General settings": {
+        "General settings": "一般設定"
+    },
+    "Send me a notification": {
+        "Send me a notification": "通知を受け取る"
+    },
+    "Show desktop notifications whenever a new wallpaper is downloaded and applied": {
+        "Show desktop notifications whenever a new wallpaper is downloaded and applied": "新しい壁紙をダウンロードして適用したときにデスクトップ通知を表示します"
+    },
+    "Keep only the last wallpaper": {
+        "Keep only the last wallpaper": "最新の壁紙のみ保持"
+    },
+    "Deletes previous wallpapers, keeping only the latest one. If disabled, it may consume disk space over time.": {
+        "Deletes previous wallpapers, keeping only the latest one. If disabled, it may consume disk space over time.": "以前の壁紙を削除し、最新のものだけを残します。無効にすると、時間とともにディスク容量を消費する場合があります。"
+    },
+    "Enable compatibility with\nGnome Extension Bing Wallpaper": {
+        "Enable compatibility with\nGnome Extension Bing Wallpaper": "Gnome 拡張機能 Bing Wallpaper\nとの互換性を有効化"
+    },
+    "Store images in the same location as the Gnome Extension Bing Wallpaper (usually ~/Pictures/BingWallpaper)": {
+        "Store images in the same location as the Gnome Extension Bing Wallpaper (usually ~/Pictures/BingWallpaper)": "Gnome 拡張機能 Bing Wallpaper と同じ場所に画像を保存します (通常は ~/Pictures/BingWallpaper)"
+    },
+    "Enable daily refresh at specific time": {
+        "Enable daily refresh at specific time": "毎日決まった時刻に更新"
+    },
+    "Change the wallpaper only at a specific time each day (replaces the 3-hour check). If Bing has not published today's image yet, it retries every 30 minutes.": {
+        "Change the wallpaper only at a specific time each day (replaces the 3-hour check). If Bing has not published today's image yet, it retries every 30 minutes.": "毎日決まった時刻にのみ壁紙を変更します (3 時間ごとの確認の代わり)。Bing が今日の画像をまだ公開していない場合は、30 分ごとに再試行します。"
+    },
+    "Daily refresh time (24h format)": {
+        "Daily refresh time (24h format)": "毎日の更新時刻 (24 時間形式)"
+    },
+    "Time to refresh wallpaper daily (format: HH:MM, e.g., 09:00 for 9 AM). Only used if daily refresh is enabled above.": {
+        "Time to refresh wallpaper daily (format: HH:MM, e.g., 09:00 for 9 AM). Only used if daily refresh is enabled above.": "壁紙を毎日更新する時刻 (形式: HH:MM、例: 午前 9 時なら 09:00)。上の毎日の更新が有効な場合のみ使用されます。"
+    },
+    "Wallpaper of the Day: update timer stopped": {
+        "Wallpaper of the Day: update timer stopped": "Wallpaper of the Day: 自動更新を停止しました"
+    },
+    "Wallpaper of the Day: update timer started": {
+        "Wallpaper of the Day: update timer started": "Wallpaper of the Day: 自動更新を開始しました"
+    },
+    "Wallpaper of the Day: inotifywait not found - install inotify-tools": {
+        "Wallpaper of the Day: inotifywait not found - install inotify-tools": "Wallpaper of the Day: inotifywait が見つかりません - inotify-tools をインストールしてください"
+    },
+    "Wallpaper of the Day: Bing unreachable": {
+        "Wallpaper of the Day: Bing unreachable": "Wallpaper of the Day: Bing に接続できません"
+    },
+    "Wallpaper download failed": {
+        "Wallpaper download failed": "壁紙のダウンロードに失敗しました"
+    },
+    "Wallpaper check finished": {
+        "Wallpaper check finished": "壁紙の確認が完了しました"
+    }
+}

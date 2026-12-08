@@ -2,7 +2,7 @@
 
 A fresh new daily wallpaper downloaded from a famous portal.
 
-Works with Dux Shell 2.x (formerly DankMaterialShell) and DMS >= 1.4.
+Works with Dux Shell >= 2.0.0 (formerly DankMaterialShell).
 
 ## Features
 
@@ -22,6 +22,14 @@ Network access is limited to `www.bing.com` (the `HPImageArchive` API and the im
 ## Settings
 
 No settings required.
+
+Optional: notifications, daily refresh time, and the Bing region (defaults to your system locale).
+
+## Translations
+
+The interface is in English and follows the Dux Shell language (Settings → Locale). Available translations: French, German, Italian, Japanese, Korean, Russian, Simplified Chinese and Spanish (`translations/`). They were machine-assisted: corrections from native speakers are welcome.
+
+To add a language, copy `translations/it.json` to `translations/<locale>.json` (e.g. `pt_BR.json`) and translate the values. Each key is the English text. Missing terms fall back to English. Reload with `dms ipc call plugins reload wallpaperBing`.
 
 ## Requirements
 

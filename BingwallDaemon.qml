@@ -14,6 +14,11 @@ PluginComponent {
     property int offlineRetryInterval: 5 * 60 * 1000
 
     property string systemLocale: Qt.locale().name.replace(/_/g, "-")
+    readonly property string bingMarket: (pluginData.bingRegion && pluginData.bingRegion !== "auto")
+                                         ? pluginData.bingRegion : systemLocale
+
+    // A different region serves a different image: fetch it now instead of at the next check.
+    onBingMarketChanged: if (root.isStarted && !root.externalWallpaperControl) wallpaperCheck()
 
     property string cachePath: pluginData.GnomeExtensionBingWallpaperCompatibility
                                ? StandardPaths.writableLocation(StandardPaths.PicturesLocation) + "/BingWallpaper/"
@@ -80,8 +85,8 @@ PluginComponent {
     onExternalWallpaperControlChanged: {
         if (!root.isStarted) return
         ToastService.showInfo(root.externalWallpaperControl
-                              ? "Wallpaper of the Day: update timer stopped"
-                              : "Wallpaper of the Day: update timer started")
+                              ? I18n.trFor("wallpaperBing", "Wallpaper of the Day: update timer stopped")
+                              : I18n.trFor("wallpaperBing", "Wallpaper of the Day: update timer started"))
     }
 
     property var lastDailyRefreshTime: pluginData.dailyRefreshTime
@@ -138,7 +143,7 @@ PluginComponent {
     function checkForEnvironmentAndStart() {
         Proc.runCommand(null, ["which", "inotifywait"], (output, exitCode) => {
             if (exitCode !== 0) {
-                ToastService.showError("Wallpaper of the Day: inotifywait not found - install inotify-tools")
+                ToastService.showError(I18n.trFor("wallpaperBing", "Wallpaper of the Day: inotifywait not found - install inotify-tools"))
                 console.error("Wallpaper of the day: inotifywait not found, install inotify-tools")
                 return
             }
@@ -248,18 +253,18 @@ PluginComponent {
     }
 
     function downloadWallpaper() {
-        const bingApiUrl = `https://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=1&mkt=${root.systemLocale}`
+        const bingApiUrl = `https://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=1&mkt=${root.bingMarket}`
         Proc.runCommand(null, ["curl", "-s", "--max-time", "15", bingApiUrl], (output, exitCode) => {
             if (exitCode === 6 || exitCode === 7 || exitCode === 28 || exitCode === 124) {
                 // couldn't resolve host / connect / timed out (124 = Proc timeout): most likely offline, retry on next check
                 console.error("Wallpaper of the day: Bing unreachable, no internet? (curl exit code " + exitCode + ")")
-                if (root.isForcing) ToastService.showError("Wallpaper of the Day: Bing unreachable")
+                if (root.isForcing) ToastService.showError(I18n.trFor("wallpaperBing", "Wallpaper of the Day: Bing unreachable"))
                 finishCheck(true)
                 return
             }
             if (exitCode !== 0) {
                 console.error("Wallpaper of the day: Failed to retrieve metadata. (curl exit code " + exitCode + ")")
-                ToastService.showError("Wallpaper download failed")
+                ToastService.showError(I18n.trFor("wallpaperBing", "Wallpaper download failed"))
                 finishCheck(true)
                 return
             }
@@ -297,7 +302,7 @@ PluginComponent {
 
                 const failDownload = message => {
                     console.error("Wallpaper of the day:", message)
-                    ToastService.showError("Wallpaper download failed")
+                    ToastService.showError(I18n.trFor("wallpaperBing", "Wallpaper download failed"))
                     Proc.runCommand(null, ["rm", "-f", temporaryPath], () => finishCheck(true), 0)
                 }
 
@@ -326,7 +331,7 @@ PluginComponent {
                             if (!root.isForcing) {
                                 bingNotification()
                             } else {
-                                ToastService.showInfo("Wallpaper check finished")
+                                ToastService.showInfo(I18n.trFor("wallpaperBing", "Wallpaper check finished"))
                             }
                         } catch (e) {
                             console.error("Wallpaper of the day: Error applying wallpaper: ", e)

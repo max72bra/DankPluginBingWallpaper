@@ -2,7 +2,7 @@
     "id": "wallpaperBing",
     "name": "Wallpaper of the Day",
     "description": "A new fresh daily wallpaper downloaded from a famous portal",
-    "version": "1.5.9",
+    "version": "1.6.0",
     "author": "maxb",
     "type": "daemon",
     "capabilities": ["wallpaper-downloader", "background-deamon"],
@@ -10,7 +10,7 @@
     "settings": "./BingwallSettings.qml",
     "icon": "wallpaper",
     "requires": ["curl","inotify-tools","libnotify"],
-    "requires_dms": ">=1.4.0",
+    "requires_dms": ">=2.0.0",
     "permissions": [
         "settings_read",
         "settings_write",

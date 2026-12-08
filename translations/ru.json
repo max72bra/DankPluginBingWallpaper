@@ -1,0 +1,107 @@
+{
+    "A wallpaper downloader from Bing": {
+        "A wallpaper downloader from Bing": "Загрузка обоев из Bing"
+    },
+    "Regional settings": {
+        "Regional settings": "Региональные настройки"
+    },
+    "Bing region": {
+        "Bing region": "Регион Bing"
+    },
+    "Region used to pick the Bing image of the day. Automatic uses your system locale. Markets not listed here are treated by Bing as Rest of World.": {
+        "Region used to pick the Bing image of the day. Automatic uses your system locale. Markets not listed here are treated by Bing as Rest of World.": "Регион, из которого берётся изображение дня Bing. «Автоматически» использует язык системы. Рынки, которых нет в списке, Bing относит к «Остальному миру»."
+    },
+    "Automatic (system locale)": {
+        "Automatic (system locale)": "Автоматически (язык системы)"
+    },
+    "Brazil (pt-BR)": {
+        "Brazil (pt-BR)": "Бразилия (pt-BR)"
+    },
+    "Canada (en-CA)": {
+        "Canada (en-CA)": "Канада (en-CA)"
+    },
+    "Canada (fr-CA)": {
+        "Canada (fr-CA)": "Канада (fr-CA)"
+    },
+    "China (zh-CN)": {
+        "China (zh-CN)": "Китай (zh-CN)"
+    },
+    "France (fr-FR)": {
+        "France (fr-FR)": "Франция (fr-FR)"
+    },
+    "Germany (de-DE)": {
+        "Germany (de-DE)": "Германия (de-DE)"
+    },
+    "India (en-IN)": {
+        "India (en-IN)": "Индия (en-IN)"
+    },
+    "Italy (it-IT)": {
+        "Italy (it-IT)": "Италия (it-IT)"
+    },
+    "Japan (ja-JP)": {
+        "Japan (ja-JP)": "Япония (ja-JP)"
+    },
+    "Spain (es-ES)": {
+        "Spain (es-ES)": "Испания (es-ES)"
+    },
+    "United Kingdom (en-GB)": {
+        "United Kingdom (en-GB)": "Великобритания (en-GB)"
+    },
+    "United States (en-US)": {
+        "United States (en-US)": "США (en-US)"
+    },
+    "Rest of World (ROW)": {
+        "Rest of World (ROW)": "Остальной мир (ROW)"
+    },
+    "General settings": {
+        "General settings": "Общие настройки"
+    },
+    "Send me a notification": {
+        "Send me a notification": "Присылать уведомление"
+    },
+    "Show desktop notifications whenever a new wallpaper is downloaded and applied": {
+        "Show desktop notifications whenever a new wallpaper is downloaded and applied": "Показывать уведомление на рабочем столе при загрузке и установке новых обоев"
+    },
+    "Keep only the last wallpaper": {
+        "Keep only the last wallpaper": "Хранить только последние обои"
+    },
+    "Deletes previous wallpapers, keeping only the latest one. If disabled, it may consume disk space over time.": {
+        "Deletes previous wallpapers, keeping only the latest one. If disabled, it may consume disk space over time.": "Удаляет предыдущие обои и оставляет только последние. Если отключено, со временем может занимать место на диске."
+    },
+    "Enable compatibility with\nGnome Extension Bing Wallpaper": {
+        "Enable compatibility with\nGnome Extension Bing Wallpaper": "Совместимость с расширением\nGnome Bing Wallpaper"
+    },
+    "Store images in the same location as the Gnome Extension Bing Wallpaper (usually ~/Pictures/BingWallpaper)": {
+        "Store images in the same location as the Gnome Extension Bing Wallpaper (usually ~/Pictures/BingWallpaper)": "Сохранять изображения туда же, куда расширение Gnome Bing Wallpaper (обычно ~/Pictures/BingWallpaper)"
+    },
+    "Enable daily refresh at specific time": {
+        "Enable daily refresh at specific time": "Обновлять ежедневно в заданное время"
+    },
+    "Change the wallpaper only at a specific time each day (replaces the 3-hour check). If Bing has not published today's image yet, it retries every 30 minutes.": {
+        "Change the wallpaper only at a specific time each day (replaces the 3-hour check). If Bing has not published today's image yet, it retries every 30 minutes.": "Менять обои только в заданное время каждый день (вместо проверки каждые 3 часа). Если Bing ещё не опубликовал сегодняшнее изображение, повтор каждые 30 минут."
+    },
+    "Daily refresh time (24h format)": {
+        "Daily refresh time (24h format)": "Время ежедневного обновления (24-часовой формат)"
+    },
+    "Time to refresh wallpaper daily (format: HH:MM, e.g., 09:00 for 9 AM). Only used if daily refresh is enabled above.": {
+        "Time to refresh wallpaper daily (format: HH:MM, e.g., 09:00 for 9 AM). Only used if daily refresh is enabled above.": "Время ежедневного обновления обоев (формат ЧЧ:ММ, например 09:00 для 9 утра). Используется, только если включено ежедневное обновление."
+    },
+    "Wallpaper of the Day: update timer stopped": {
+        "Wallpaper of the Day: update timer stopped": "Wallpaper of the Day: автообновление остановлено"
+    },
+    "Wallpaper of the Day: update timer started": {
+        "Wallpaper of the Day: update timer started": "Wallpaper of the Day: автообновление запущено"
+    },
+    "Wallpaper of the Day: inotifywait not found - install inotify-tools": {
+        "Wallpaper of the Day: inotifywait not found - install inotify-tools": "Wallpaper of the Day: inotifywait не найден - установите inotify-tools"
+    },
+    "Wallpaper of the Day: Bing unreachable": {
+        "Wallpaper of the Day: Bing unreachable": "Wallpaper of the Day: Bing недоступен"
+    },
+    "Wallpaper download failed": {
+        "Wallpaper download failed": "Не удалось загрузить обои"
+    },
+    "Wallpaper check finished": {
+        "Wallpaper check finished": "Проверка обоев завершена"
+    }
+}
